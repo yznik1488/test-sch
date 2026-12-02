@@ -1,6 +1,6 @@
 // SCHOOL SCHEDULE — Scriptable widget for iPhone
 // После публикации сайта адрес ниже уже настроен под аккаунт yznik1488.
-const DATA_URL = "https://yznik1488.github.io/school-schedule/schedule.json";
+const DATA_URL = "https://yznik1488.github.io/test-sch/schedule.json";
 const data = await new Request(DATA_URL).loadJSON();
 const now = new Date();
 const day = now.getDay();
